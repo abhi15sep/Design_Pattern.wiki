@@ -11,3 +11,12 @@ The idea here is separation of concerns: If the code that uses the object also h
 * Notice that based on the input parameter, different subclass is created and returned. getComputer is the factory method.
 
 ![Factory Design Pattern](http://cdn.journaldev.com/wp-content/uploads/2013/05/factory-pattern-java.png)
+
+## Advantages:
+1. Factory design pattern provides approach to code for interface rather than implementation.
+1. Factory pattern removes the instantiation of actual implementation classes from client code. Factory pattern makes our code more robust, less coupled and easy to extend. For example, we can easily change PC class implementation because client program is unaware of this.
+1. Factory pattern provides abstraction between implementation and client classes through inheritance.
+
+## Factory Design Pattern Examples in JDK
+1. java.util.Calendar, ResourceBundle and NumberFormat getInstance() methods uses Factory pattern.
+1. valueOf() method in wrapper classes like Boolean, Integer etc.
