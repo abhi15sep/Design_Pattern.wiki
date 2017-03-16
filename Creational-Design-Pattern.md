@@ -1,4 +1,4 @@
-### a) Factory Design Pattern
+# A) Factory Design Pattern
 
 ## When to use ?
 Factory design pattern is used when we have a super class with multiple sub-classes and based on input, we need to return one of the sub-class.
