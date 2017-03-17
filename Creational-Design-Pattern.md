@@ -20,3 +20,21 @@ The idea here is separation of concerns: If the code that uses the object also h
 ## Factory Design Pattern Examples in JDK
 1. java.util.Calendar, ResourceBundle and NumberFormat getInstance() methods uses Factory pattern.
 1. valueOf() method in wrapper classes like Boolean, Integer etc.
+
+# B) Abstract Factory Design Pattern
+
+## When to use ?
+* This factory class returns different subclasses based on the input provided and factory class uses if-else or switch statement to achieve this.
+* In Abstract Factory pattern, we get rid of if-else block and have a factory class for each sub-class. Then an Abstract Factory class that will return the sub-class based on the input factory class.
+
+![Abstract Factory Design Pattern](http://cdn.journaldev.com/wp-content/uploads/2013/06/Abstract-Factory-Pattern.png)
+
+## Advantages:
+1. Abstract Factory design pattern provides approach to code for interface rather than implementation.
+1. Abstract Factory pattern is “factory of factories” and can be easily extended to accommodate more products, for example we can add another sub-class Laptop and a factory LaptopFactory.
+1. Abstract Factory pattern is robust and avoid conditional logic of Factory pattern.
+
+## Abstract Factory Design Pattern Examples in JDK
+1. javax.xml.parsers.DocumentBuilderFactory#newInstance()
+1. javax.xml.transform.TransformerFactory#newInstance()
+1. javax.xml.xpath.XPathFactory#newInstance()
